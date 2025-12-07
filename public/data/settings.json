@@ -75,10 +75,10 @@
     ],
 
     "consoleMessageForDevelopers": {
-        "title": "\uD83D\uDDA5️ Hey there, fellow developer!",
+        "title": "\uD83D\uDDA5️ Hey There!" ,
         "items": [
             {
-                "description": "This is an open-source template based on the React framework.",
+                "description": "This project is developed using React, with structure and design customized for proprietary use",
                 "list": [],
                 "listStyle": "none"
             },
@@ -89,23 +89,22 @@
                     "Smooth Scrollbar: https://tinyurl.com/4yhm4n4a",
                     "Swiper: https://swiperjs.com/",
                     "EmailJS: https://www.emailjs.com/",
-                    "Font Awesome: https://fontawesome.com/",
-                    "PrimeIcons: https://primefaces.org/"
+                    "Font Awesome: https://fontawesome.com/"
                 ],
                 "listStyle": "bulleted"
             },
             {
-                "description": "Clone it and customize it for your own portfolio:",
+                "description": "Don't Clone it and customize it for your own portfolio:",
                 "list": [
-                    "https://github.com/ryanbalieiro/react-portfolio-template"
+                    "https://github.com/"
                 ],
                 "listStyle": "none"
             },
             {
                 "description": "Developer Info:",
                 "list": [
-                    "GitHub: https://github.com/ryanbalieiro",
-                    "Website: https://ryanbalieiro.com"
+                    "GitHub: https://github.com/quaidsansari",
+                    "Website: https://instagram.com/"
                 ],
                 "listStyle": "bulleted"
             }
